@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Low-level enjoyer. building fast and reliable software. visit [my personal website](https://rizukirr.app.vercel).
+  Low-level enjoyer. building fast and reliable software. visit my personal  <a href="https://rizukirr.app.vercel/">Website</a>
 </p>
 
 <p align="center">
