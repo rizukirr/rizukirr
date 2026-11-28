@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Low-level enjoyer. building fast and reliable software. Author and maintainer of <a href="https://muslimtify.org">Muslimtify</a>.
+  Low-level enjoyer. building fast and reliable software. visit [my personal website](https://rizukirr.app.vercel).
 </p>
 
 <p align="center">
